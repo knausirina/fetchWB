@@ -1,0 +1,1 @@
+The application nextjs reads data from the Wildberries API https://common-api.wildberries.ru/api/v1/tariffs/box?date=formattedDate and saves it in the PostRescue and GoogleDocs databases every 5 minutes.
