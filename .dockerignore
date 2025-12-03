@@ -1,0 +1,10 @@
+.dockerignore
+node_modules
+.vscode
+.sql
+.idea
+dist
+.gitignore
+.DS_Store
+README.md
+.env
